@@ -8,7 +8,7 @@ def withdraw_number(balanceCurrent, amount):
 
 balance = withdraw_number(200,160) #value would be what was calculated inside local func. DOI!
 
-print("The Current Number is", balance)
+print("The Current Number is " + balance)
 
 if (balance <= 100):
     print("\nLet's add numbers")

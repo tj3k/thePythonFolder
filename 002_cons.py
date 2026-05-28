@@ -9,4 +9,4 @@ if 5<6:
 print("Fake")
 
 name=input("Insert Name : ")
-print("Cool name,", name,".")   #what's making this extra space?
+print("Cool name, " + name + ".")   #what's making this extra space?
