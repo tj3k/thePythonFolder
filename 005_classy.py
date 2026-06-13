@@ -14,7 +14,7 @@ genome = kitty('Genome', 'People')
 genome.play()
 
 # moduls
-# used for storing classes in :o, kinda like c++ headrz
+# used for storing classes in :o, kinda like c++ headers
 
 import random
 
