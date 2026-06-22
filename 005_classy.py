@@ -21,7 +21,38 @@ import random
 numbas = [6,7,8,9,0]
 
 random.shuffle(numbas)
-print(numbas)
+print("\n",numbas)
+# print(*numbas, sep='\n') cool thing I found (spaces each entry in new line)
 
 numb = random.choice(numbas)
 print(numb)
+
+#new stuff (dictionaries n collections)
+
+scotlandCities =[
+    'Glasgow',
+    'Shetland',
+    'Edinburgh',
+    'Falkirk',
+]
+scotlandSymbols = {
+    'animal': 'unicorn',
+    'meal': 'tikka masala', # 'fish & chips', 'pork pie',
+    'flower': 'thistle',
+    #etc etc
+}
+
+print ("\n" + scotlandSymbols['meal'] + "\n")
+
+
+#iterations
+
+spices = [
+    'salt',
+    'pepper',
+    'cumin',
+    'tumeric',
+]
+
+for spice in spices:
+    print(spice)
