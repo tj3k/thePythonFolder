@@ -56,3 +56,12 @@ spices = [
 
 for spice in spices:
     print(spice)
+
+print("we're done here")
+
+print('\n' "Now let's iterate on numbers" + '\n')
+i = 5
+while i <= 100:
+    print(i)
+    i += 5
+print('\n' + "donezo")
